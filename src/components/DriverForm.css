@@ -1,0 +1,61 @@
+.driver-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(100%, 380px);
+  margin: 0 auto;
+  padding: 26px;
+  border: 1px solid #e0e6ef;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(28, 48, 78, 0.06);
+  text-align: left;
+}
+
+.driver-form h2 {
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+.driver-form label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.driver-form input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.driver-form input:focus {
+  outline: 2px solid #8db8f4;
+  border-color: #3478d4;
+}
+
+.driver-form button {
+  margin-top: 8px;
+  padding: 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #3478d4;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.driver-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.driver-form [role="status"] {
+  color: #187443;
+}
+
+.driver-form [role="alert"] {
+  color: #bd3030;
+}
